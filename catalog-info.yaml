@@ -12,4 +12,4 @@ metadata:
 spec:
   type: resource
   lifecycle: production
-  owner: group:portal-interview/team-sauce
+  owner: group:default/team-sauce
